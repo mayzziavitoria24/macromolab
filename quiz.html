@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz | MacroLab</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="quiz.js" defer></script>
+</head>
+<body>
+    
+    <a href="referencias.html" class="botao-informacoes">?</a>
+
+    <a href="index.html" class="botao-inicio">⌂</a>
+    
+    <button id="botaoTema" class="botao-tema" type="button">🌙 Tema escuro</button>
+    
+    <header>
+        <h1>──────── MACROMO<span>LAB</span> ────────</h1>
+        <p>Descobrindo como a química faz parte de tudo 
+            ao nosso redor!</p>
+        
+        </header>
+        
+        <div class="pagina">
+        <nav id="menuLateral">
+            <a href="polimeros.html"><img src="img/polimerosIcon.png" alt=""><span>Polímeros</span></a>
+            <a href="lipidios.html"><img src="img/lipidiosIcon.png" alt=""><span>Lipídios</span></a>
+            <a href="carboidratos.html"><img src="img/carboIcon.png" alt=""><span>Carboidratos</span></a>
+            <a href="proteinas.html"><img src="img/proteIcon.png" alt=""><span>Proteínas</span></a>
+            <a href="acidos-nucleicos.html"><img src="img/acidos-nucleicoIcon.png" alt=""><span>Ácidos Nucleicos</span></a>
+            <a href="quiz.html" class="ativo"><img src="img/quizIcon.png" alt=""><span>Quiz</span></a>
+            <button id="botaoMenu" onclick="alternarMenu()" type="button" aria-label="Recolher menu">❮</button>
+        </nav>
+        
+        <main>
+            <section class="pagina-quiz">
+                <div class="quiz-cabecalho">
+                    <span class="quiz-etiqueta">MACROMOLAB • DESAFIO</span>
+                    <h2>Teste seus conhecimentos!</h2>
+                    <p>Responda às perguntas sobre os conteúdos estudados no site e descubra quanto você aprendeu sobre as macromoléculas.</p>
+                </div>
+
+                <div class="quiz-painel" id="quizPainel">
+                    <div class="quiz-progresso-linha">
+                        <span id="numeroQuestao">Questão 1 de 10</span>
+                        <span id="pontuacaoAtual">Acertos: 0</span>
+                    </div>
+
+                    <div class="quiz-barra">
+                        <div id="quizProgresso"></div>
+                    </div>
+
+                    <h3 id="perguntaTexto"></h3>
+                    <div id="alternativas" class="quiz-alternativas"></div>
+
+                    <p id="feedbackQuiz" class="quiz-feedback" aria-live="polite"></p>
+
+                    <div class="quiz-acoes">
+                        <button id="confirmarResposta" class="quiz-botao" type="button">
+                            Confirmar resposta
+                        </button>
+
+                        <button id="proximaQuestao" class="quiz-botao" type="button" hidden>
+                            Próxima questão
+                        </button>
+                    </div>
+                </div>
+
+                <div id="resultadoQuiz" class="quiz-resultado" hidden aria-live="polite">
+                    <div class="resultado-icone">🏆</div>
+                    <h3>Quiz concluído!</h3>
+                    <p id="mensagemResultado"></p>
+                    <p id="detalheResultado" class="resultado-detalhe"></p>
+
+                    <button id="reiniciarQuiz" class="quiz-botao" type="button">
+                        Refazer quiz
+                    </button>
+                </div>
+
+            </section>
+
+            <footer>
+                <p>Discentes: Camila Borges, Edilson Vitor, Mayzzia Vitória e Ruan Gonçalves | Turma: 3° Informática Vespertino</p>
+            </footer>
+        </main>
+    </div>
+</body>
+</html>
